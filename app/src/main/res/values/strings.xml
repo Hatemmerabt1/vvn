@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Strength Log</string>
+    <string name="nav_routines">Workouts</string>
+    <string name="nav_exercises">Exercises</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_data">Backup</string>
+    <string name="action_finish">Finish</string>
+    <string name="action_start_empty">Quick Start</string>
+    <string name="action_new_routine">New Routine</string>
+    <string name="action_add_set">+ Add Set</string>
+    <string name="action_add_drop">+ Drop Set</string>
+    <string name="action_add_myo">+ Myo-Rep</string>
+    <string name="rest_timer_label">Rest Timer</string>
+    <string name="plate_calc_title">Plate Calculator</string>
+</resources>

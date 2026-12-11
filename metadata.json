@@ -1,0 +1,8 @@
+{
+  "name": "Remix Strength Log",
+  "description": "Offline-first strength and hypertrophy workout tracker with effective volume scoring, progression rules, rest timer, plate calculator, and JSON/CSV backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
